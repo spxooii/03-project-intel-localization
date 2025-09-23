@@ -77,7 +77,7 @@ body {
 .timeline-card:hover {
     transform: translateY(-10px) scale(1.05);
     box-shadow: 0 10px 20px rgba(0,0,0,0.15);
-}
+} 
 
 /* Year & Milestone */
 .timeline-card .year {
@@ -131,6 +131,62 @@ body {
     opacity: 1;
 }
 
+/* Subscription Form Styling */
+.subscription-section {
+  background: whitesmoke;
+  border-radius: 15px;
+}
+
+.subscription-section .subscribe-btn {
+  background: #003d82;
+  border-color: #003d82;
+  color: whitesmoke;
+}
+
+.subscription-section .subscribe-btn:hover {
+  background: #005a9e;
+  border-color: #005a9e;
+}
+
+.subscription-section .subscribe-btn:focus {
+  background-color:#005a9e;
+  border-color:#005a9e;
+  box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+/* Bootstrap Card Styling */
+.container .card {
+  background-color: whitesmoke;
+  color: #043357;
+}
+
+.container .card-title {
+  color: #022753;
+}
+
+.container .card-text {
+  color: #0071C5;
+}
+
+.container .btn-outline-primary {
+  color: #003d82;
+  border-color: #003d82;
+}
+
+.container .btn-outline-primary:hover {
+  background-color: #003d82;
+  color: whitesmoke;
+  border-color: #003d82;
+}
+
+/* Footer Styling */
+footer {
+  background: linear-gradient(135deg, #0071C5, #003d82);
+}
+
+footer .text-light:hover {
+  color: whitesmoke;
+}
 
 /* Responsive Design*/
 @media (max-width: 600px) {
@@ -144,3 +200,22 @@ body {
         width: 80%;
     }
 }
+
+/* RTL Support */
+[dir="rtl"] .timeline {
+  direction: rtl;
+  flex-direction: row-reverse; /* ensure visual RTL flow */
+}
+
+[dir="rtl"] .timeline-card {
+  text-align: right;
+}
+
+[dir="rtl"] .card-body.text-center {
+  text-align: right !important;
+}
+
+[dir="rtl"] .timeline-note p {
+  text-align: right;
+}
+
